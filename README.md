@@ -17,6 +17,7 @@ What if we bring ALL the productivity AI tooling into 1 single place?
 
 ### GitHub
 
+- [obra](https://github.com/obra) / [superpowers](https://github.com/obra/superpowers)
 - [`github`](https://github.com/github)
   - [`spec-kit`](https://github.com/github/spec-kit)
   - [`awesome-copilot`](https://github.com/github/awesome-copilot)
