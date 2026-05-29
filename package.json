@@ -1,0 +1,33 @@
+{
+  "name": "ai-tooling",
+  "version": "0.1.0",
+  "description": "AI tooling",
+  "keywords": [
+    "AI",
+    "tools",
+    "skills",
+    "agents",
+    "plugins",
+    "instructions",
+    "hooks",
+    "workflows"
+  ],
+  "homepage": "https://github.com/percebus/ai-tooling#readme",
+  "bugs": {
+    "url": "https://github.com/percebus/ai-tooling/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/percebus/ai-tooling.git"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "author": "JCystems",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "npm:install:global": "npm install --location=global skills",
+    "setup": "npm run npm:install:global",
+    "setup:ci": "npm run npm:install:global",
+    "test": "exit 0"
+  }
+}
