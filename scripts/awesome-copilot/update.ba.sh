@@ -12,9 +12,10 @@ mv repositories/awesome-copilot/hooks/** .github/hooks
 # WARNING: might cost money
 # cp -r repositories/awesome-copilot/workflows/** .github/workflows --force
 
-shopt -s dotglob
-mv repositories/awesome-copilot/skills/** .github/skills
-shopt -u dotglob
+# NOTE: using npx
+# shopt -s dotglob
+# mv repositories/awesome-copilot/skills/** .github/skills
+# shopt -u dotglob
 
 set +x
 set +e
