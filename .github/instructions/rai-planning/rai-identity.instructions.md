@@ -102,6 +102,14 @@ The formal JSON Schema definition is at `scripts/linting/schemas/rai-state.schem
   "impactAssessmentGenerated": false,
   "evidenceRegisterComplete": false,
   "handoffGenerated": { "ado": false, "github": false },
+  "phaseGates": {
+    "phase1": { "gate": "summary-and-advance" },
+    "phase2": { "gate": "hard", "confirmedAt": null },
+    "phase3": { "gate": "hard", "confirmedAt": null },
+    "phase4": { "gate": "summary-and-advance" },
+    "phase5": { "gate": "summary-and-advance" },
+    "phase6": { "gate": "hard", "confirmedAt": null }
+  },
   "gateResults": {
     "prohibitedUsesGate": {
       "status": "pending",
@@ -336,7 +344,6 @@ Display the disclaimer blockquote and attribution notices to the user at the beg
 Re-display the disclaimer blockquote to the user at every session exit point. Exit points include:
 
 * **Phase 6 completion**: After presenting the final review summary and before creating any backlog work items.
-* **Compact handoff**: Before compacting the conversation context.
 * **Error exit**: When an unrecoverable error terminates the session early.
 * **User-initiated exit**: When the user ends the session before completing all phases.
 
