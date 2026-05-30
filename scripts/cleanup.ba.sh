@@ -23,8 +23,5 @@ mkdir -p ./.github/skills
 rm -rf ./.github/workflows
 mkdir -p ./.github/workflows
 
-rm -rf ./plugins
-mkdir -p plugins
-
 set +x
 set +e
